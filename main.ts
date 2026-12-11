@@ -7,13 +7,13 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY = `Dear friend,
 
-I know that sick feeling after you hit send and watched it drop — like you stepped on a trapdoor. I have sat there, refreshing a red chart as if staring could undo it.
+I know that feeling after you hit send and watched it drop — like you stepped on a trapdoor. I have sat there, refreshing a red chart as if staring could undo it.
 
-Here is what I wish someone had told me: you did not lose because you are bad at this. You bought urgency instead of a reason you could say out loud. Feelings move faster than plans, every time.
+What I wish someone had told me: you did not lose because you are bad at this. You bought urgency instead of a reason you could say aloud. Feelings move faster than plans.
 
-So do not chase it tonight. Write why you bought in one sentence, and what would have to be true to buy again. That sentence is worth more than the coin was.
+So do not chase it tonight. This loss is tuition, not a verdict. Write why you bought in one sentence, and what would have to be true to buy again. Keep that sentence. Let the coin go.
 
-You are still curious enough to start — that counts. Start smaller, slower, reason first. I will be here for the next try.
+You are curious enough to start — that counts. Start smaller, slower, reason first. I will be here for the next try.
 
 Love, a friend who has been there`;
 
